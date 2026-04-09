@@ -1,12 +1,12 @@
 # encoding: ascii-8bit
 
-# Copyright 2026 OpenC3, Inc.
+# Copyright 2026, OpenC3, Inc.
 # All Rights Reserved.
 #
-# This file may only be used under the terms of a commercial license
-# purchased from OpenC3, Inc.
-#
-# The development of this software was funded in-whole or in-part by MethaneSAT LLC.
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+# See LICENSE.txt for more details.
 
 Gem::Specification.new do |s|
   s.name = 'openc3-cosmos-elegoo-tumbller'
